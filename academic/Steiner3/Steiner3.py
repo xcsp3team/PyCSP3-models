@@ -46,4 +46,6 @@ satisfy(
 
 """ Comments
 1) It is faster to use a list than a set for the table T
+
+2) data used for the 2026 competition are: [7, 8, 9, 10, 11, 12, 13, 14]
 """
